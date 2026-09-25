@@ -1,0 +1,21 @@
+# .NET build output
+bin/
+obj/
+
+# Local configuration and tooling
+.vs/
+.vscode/
+*.user
+*.suo
+
+# Node / Expo dependencies and generated state
+mobile/node_modules/
+mobile/node_modules.partial/
+mobile/.expo/
+mobile/dist/
+
+# Logs and local environment files
+*.log
+.env
+.env.*
+!.env.example
