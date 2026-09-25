@@ -58,7 +58,7 @@ public sealed class LeadStore
         {
             return imported;
         }
- 
+
         foreach (var entry in entries.EnumerateArray())
         {
             var pageId = entry.TryGetProperty("id", out var page)
